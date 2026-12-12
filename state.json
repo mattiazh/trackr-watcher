@@ -824,7 +824,7 @@
     "opening": "2026-10-01T00:00:00.000Z"
   },
   "UK Finance::4xw0znsp43": {
-    "closing": null,
+    "closing": "2026-12-07T00:00:00.000Z",
     "opening": "2026-10-19T00:00:00.000Z"
   },
   "UK Finance::5abmj8esbp": {
@@ -844,7 +844,7 @@
     "opening": "2026-10-12T00:00:00.000Z"
   },
   "UK Finance::63al2mhfvv": {
-    "closing": null,
+    "closing": "2026-12-07T00:00:00.000Z",
     "opening": "2026-10-06T00:00:00.000Z"
   },
   "UK Finance::661ba2dbyd": {
@@ -852,7 +852,7 @@
     "opening": "2026-09-07T00:00:00.000Z"
   },
   "UK Finance::6xgkcen2h8": {
-    "closing": "2026-12-20T00:00:00.000Z",
+    "closing": "2026-12-08T00:00:00.000Z",
     "opening": "2026-11-06T00:00:00.000Z"
   },
   "UK Finance::6z9ln5e52v": {
@@ -992,7 +992,7 @@
     "opening": null
   },
   "UK Finance::apyw38vww4": {
-    "closing": null,
+    "closing": "2026-12-07T00:00:00.000Z",
     "opening": "2026-09-01T00:00:00.000Z"
   },
   "UK Finance::arqa3vd0rc": {
@@ -1084,7 +1084,7 @@
     "opening": null
   },
   "UK Finance::bnq8sc9w6e": {
-    "closing": "2027-04-30T00:00:00.000Z",
+    "closing": "2027-04-08T00:00:00.000Z",
     "opening": "2026-09-24T00:00:00.000Z"
   },
   "UK Finance::br88k83y8c": {
@@ -1116,7 +1116,7 @@
     "opening": "2026-10-11T00:00:00.000Z"
   },
   "UK Finance::c0sc7rbux1": {
-    "closing": null,
+    "closing": "2026-12-07T00:00:00.000Z",
     "opening": "2026-09-11T00:00:00.000Z"
   },
   "UK Finance::c0wmvj8qon": {
@@ -1156,7 +1156,7 @@
     "opening": null
   },
   "UK Finance::cdg1tg94ta": {
-    "closing": null,
+    "closing": "2026-12-07T00:00:00.000Z",
     "opening": "2026-10-15T00:00:00.000Z"
   },
   "UK Finance::chbmtdbpl0": {
@@ -1356,7 +1356,7 @@
     "opening": "2026-05-17T00:00:00.000Z"
   },
   "UK Finance::exvak3czfl": {
-    "closing": null,
+    "closing": "2026-12-07T00:00:00.000Z",
     "opening": "2026-09-17T00:00:00.000Z"
   },
   "UK Finance::ez4juzixva": {
@@ -1388,7 +1388,7 @@
     "opening": "2026-10-22T00:00:00.000Z"
   },
   "UK Finance::f9z38d0inb": {
-    "closing": null,
+    "closing": "2026-12-07T00:00:00.000Z",
     "opening": "2026-09-01T00:00:00.000Z"
   },
   "UK Finance::fard0ap99i": {
@@ -1444,11 +1444,11 @@
     "opening": null
   },
   "UK Finance::ft3m2hxomj": {
-    "closing": null,
+    "closing": "2026-12-07T00:00:00.000Z",
     "opening": "2026-04-04T00:00:00.000Z"
   },
   "UK Finance::ftem3o41zb": {
-    "closing": "2026-12-22T00:00:00.000Z",
+    "closing": "2026-12-10T00:00:00.000Z",
     "opening": "2026-11-05T00:00:00.000Z"
   },
   "UK Finance::fts0nn1xtu": {
@@ -1468,7 +1468,7 @@
     "opening": null
   },
   "UK Finance::gbignl0m21": {
-    "closing": null,
+    "closing": "2026-12-07T00:00:00.000Z",
     "opening": "2026-07-31T00:00:00.000Z"
   },
   "UK Finance::gc9gpn82zu": {
@@ -1768,8 +1768,8 @@
     "opening": null
   },
   "UK Finance::jy3r8dloa9": {
-    "closing": null,
-    "opening": null
+    "closing": "2026-11-27T00:00:00.000Z",
+    "opening": "2026-11-16T00:00:00.000Z"
   },
   "UK Finance::jyb7ovz5je": {
     "closing": "2026-10-27T00:00:00.000Z",
@@ -1824,8 +1824,8 @@
     "opening": "2026-05-29T00:00:00.000Z"
   },
   "UK Finance::ki2ye9ze23": {
-    "closing": null,
-    "opening": null
+    "closing": "2027-01-10T00:00:00.000Z",
+    "opening": "2026-12-13T00:00:00.000Z"
   },
   "UK Finance::kk8tgbn1mu": {
     "closing": "2027-02-22T00:00:00.000Z",
@@ -2108,7 +2108,7 @@
     "opening": null
   },
   "UK Finance::nt4r2yrqtu": {
-    "closing": null,
+    "closing": "2026-12-07T00:00:00.000Z",
     "opening": "2026-10-12T00:00:00.000Z"
   },
   "UK Finance::nv019hrcqv": {
@@ -2128,11 +2128,11 @@
     "opening": null
   },
   "UK Finance::nx5tp91e0i": {
-    "closing": null,
+    "closing": "2026-12-07T00:00:00.000Z",
     "opening": "2026-07-15T00:00:00.000Z"
   },
   "UK Finance::o11ofpk9ji": {
-    "closing": "2026-12-20T00:00:00.000Z",
+    "closing": "2026-12-08T00:00:00.000Z",
     "opening": "2026-11-06T00:00:00.000Z"
   },
   "UK Finance::o1vkdelshm": {
@@ -2148,7 +2148,7 @@
     "opening": null
   },
   "UK Finance::o4yuh9duy2": {
-    "closing": null,
+    "closing": "2026-12-01T00:00:00.000Z",
     "opening": "2026-09-15T00:00:00.000Z"
   },
   "UK Finance::o75mg75ucl": {
@@ -2164,7 +2164,7 @@
     "opening": null
   },
   "UK Finance::obbqudciiw": {
-    "closing": "2026-12-31T00:00:00.000Z",
+    "closing": "2026-12-08T00:00:00.000Z",
     "opening": "2026-11-06T00:00:00.000Z"
   },
   "UK Finance::obqddd0qpj": {
@@ -2216,7 +2216,7 @@
     "opening": "2026-09-18T00:00:00.000Z"
   },
   "UK Finance::ov9rqhadd8": {
-    "closing": null,
+    "closing": "2026-12-07T00:00:00.000Z",
     "opening": "2026-08-20T00:00:00.000Z"
   },
   "UK Finance::oxhgvuijlq": {
@@ -2336,7 +2336,7 @@
     "opening": "2026-10-12T00:00:00.000Z"
   },
   "UK Finance::qf1fmy9uio": {
-    "closing": null,
+    "closing": "2026-12-07T00:00:00.000Z",
     "opening": "2026-08-27T00:00:00.000Z"
   },
   "UK Finance::qgua0k1sb0": {
@@ -2416,7 +2416,7 @@
     "opening": null
   },
   "UK Finance::r3vme7ip84": {
-    "closing": null,
+    "closing": "2026-12-07T00:00:00.000Z",
     "opening": "2026-10-15T00:00:00.000Z"
   },
   "UK Finance::r5noscwdgi": {
@@ -2440,11 +2440,11 @@
     "opening": "2026-09-04T00:00:00.000Z"
   },
   "UK Finance::rd3onmzp20": {
-    "closing": null,
+    "closing": "2026-12-07T00:00:00.000Z",
     "opening": "2026-08-31T00:00:00.000Z"
   },
   "UK Finance::rev290n0ei": {
-    "closing": "2026-12-20T00:00:00.000Z",
+    "closing": "2026-12-08T00:00:00.000Z",
     "opening": "2026-11-06T00:00:00.000Z"
   },
   "UK Finance::rfey4f7mgn": {
@@ -2485,7 +2485,7 @@
   },
   "UK Finance::s07se1yhgq": {
     "closing": null,
-    "opening": null
+    "opening": "2026-12-08T00:00:00.000Z"
   },
   "UK Finance::s0cxzr84uo": {
     "closing": "2026-08-05T00:00:00.000Z",
@@ -2576,8 +2576,8 @@
     "opening": "2026-09-09T00:00:00.000Z"
   },
   "UK Finance::sy6ujhpmmm": {
-    "closing": null,
-    "opening": null
+    "closing": "2027-01-17T00:00:00.000Z",
+    "opening": "2026-12-10T00:00:00.000Z"
   },
   "UK Finance::t1pqcm4j5j": {
     "closing": null,
@@ -2640,11 +2640,11 @@
     "opening": "2026-10-05T00:00:00.000Z"
   },
   "UK Finance::tmlue1jlu5": {
-    "closing": null,
+    "closing": "2026-12-06T00:00:00.000Z",
     "opening": "2026-06-30T00:00:00.000Z"
   },
   "UK Finance::tos8xqhhjo": {
-    "closing": null,
+    "closing": "2026-12-03T00:00:00.000Z",
     "opening": "2026-10-08T00:00:00.000Z"
   },
   "UK Finance::tq7f2zzimo": {
@@ -2672,12 +2672,16 @@
     "opening": "2026-08-03T00:00:00.000Z"
   },
   "UK Finance::twiav5mr2j": {
-    "closing": null,
-    "opening": null
+    "closing": "2026-12-23T00:00:00.000Z",
+    "opening": "2026-12-14T00:00:00.000Z"
   },
   "UK Finance::twwwd5dcrz": {
     "closing": null,
     "opening": "2026-11-03T00:00:00.000Z"
+  },
+  "UK Finance::u15x13tz2k": {
+    "closing": null,
+    "opening": "2026-12-09T00:00:00.000Z"
   },
   "UK Finance::u6u7g8623u": {
     "closing": null,
@@ -2724,7 +2728,7 @@
     "opening": null
   },
   "UK Finance::upt44nsdkg": {
-    "closing": null,
+    "closing": "2026-12-07T00:00:00.000Z",
     "opening": "2026-09-16T00:00:00.000Z"
   },
   "UK Finance::usfmuvsk6w": {
@@ -3120,8 +3124,8 @@
     "opening": "2026-08-24T00:00:00.000Z"
   },
   "UK Finance::ywq6th5esp": {
-    "closing": null,
-    "opening": null
+    "closing": "2027-01-14T00:00:00.000Z",
+    "opening": "2026-12-11T00:00:00.000Z"
   },
   "UK Finance::yx7y1cnitj": {
     "closing": null,
